@@ -1,0 +1,4 @@
+project_id = "elgqgwcgbgwwcfajyplo"
+
+[functions.analyze-speech]
+verify_jwt = true
